@@ -1,0 +1,81 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.cocomo:cocomo-backend >----------------------
+[INFO] Building COCOMO Estimator Backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.0:run (default-cli) > test-compile @ cocomo-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ cocomo-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ cocomo-backend ---
+[INFO] Changes detected - recompiling the module! :input tree
+[INFO] Compiling 23 source files with javac [debug release 17] to target\classes
+[INFO] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ cocomo-backend ---
+[INFO] skip non existing resourceDirectory C:\Users\sarvesh\Desktop\cocomo-fullstack\cocomo-fullstack\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ cocomo-backend ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] 
+[INFO] <<< spring-boot:3.2.0:run (default-cli) < test-compile @ cocomo-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.0:run (default-cli) @ cocomo-backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-03-16T18:58:48.744+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] com.cocomo.CocomoApplication             : Starting CocomoApplication using Java 21.0.10 with PID 22340 (C:\Users\sarvesh\Desktop\cocomo-fullstack\cocomo-fullstack\backend\target\classes started by sarvesh in C:\Users\sarvesh\Desktop\cocomo-fullstack\cocomo-fullstack\backend)
+2026-03-16T18:58:48.746+05:30 DEBUG 22340 --- [cocomo-backend] [  restartedMain] com.cocomo.CocomoApplication             : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-03-16T18:58:48.747+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] com.cocomo.CocomoApplication             : No active profile set, falling back to 1 default profile: "default"
+2026-03-16T18:58:48.805+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-16T18:58:48.805+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-16T18:58:50.425+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-03-16T18:58:50.441+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-16T18:58:50.442+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-03-16T18:58:50.523+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-16T18:58:50.527+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1719 ms
+2026-03-16T18:58:50.660+05:30 DEBUG 22340 --- [cocomo-backend] [  restartedMain] com.cocomo.security.JwtFilter            : Filter 'jwtFilter' configured for use
+2026-03-16T18:58:51.066+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@262912bc, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@764a99f, org.springframework.security.web.context.SecurityContextHolderFilter@31abeba7, org.springframework.security.web.header.HeaderWriterFilter@478b638e, org.springframework.web.filter.CorsFilter@796d0983, org.springframework.security.web.authentication.logout.LogoutFilter@1a1dbebe, com.cocomo.security.JwtFilter@795e9d8c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7a7d6c7d, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5912a78e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@70b9111f, org.springframework.security.web.session.SessionManagementFilter@75e22dac, org.springframework.security.web.access.ExceptionTranslationFilter@476c1823, org.springframework.security.web.access.intercept.AuthorizationFilter@e35eb25]
+2026-03-16T18:58:51.344+05:30  WARN 22340 --- [cocomo-backend] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-03-16T18:58:51.368+05:30  WARN 22340 --- [cocomo-backend] [  restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-03-16T18:58:51.434+05:30  INFO 22340 --- [cocomo-backend] [  restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-16T18:58:51.458+05:30 ERROR 22340 --- [cocomo-backend] [  restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.402 s
+[INFO] Finished at: 2026-03-16T18:58:51+05:30
+[INFO] ------------------------------------------------------------------------
